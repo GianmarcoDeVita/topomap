@@ -173,7 +173,7 @@ The labels of the final topographical map generated and selected by TopoMap, can
 
 ### Citation
 
-If you use this tool in your research, please cite the following paper:
+If you use this tool in your research, please cite the following papers:
 
 ```bibtex
 @INPROCEEDINGS{11600505,
@@ -182,10 +182,19 @@ If you use this tool in your research, please cite the following paper:
   title={TopoMap: Automated Topographical Mapping of the Deep Learning Input Space}, 
   year={2026},
   pages={319--323},
-  keywords={Modeling;Testing;Labeling;Printing;Training;Conferences;Deep learning;Learning (artificial intelligence);Machine learning;Accuracy;Software testing;Deep learning testing;Test input clustering},
   doi={10.1109/ICST69053.2026.00049}}
+
+@article{https://doi.org/10.1002/stvr.70033,
+  author = {De Vita, Gianmarco and Humbatova, Nargiz and Tonella, Paolo},
+  title = {TopoMap: A Feature-Based Discriminator of the Topographical Regions in the Test Input Space},
+  journal = {Software Testing, Verification and Reliability},
+  volume = {37},
+  number = {2},
+  pages = {e70033},
+  doi = {https://doi.org/10.1002/stvr.70033},
+  year = {2027}}
 ```
 
 ### References:
 
-[1] De Vita, G., Humbatova, N., & Tonella, P. (2025). TopoMap: A Feature-based Semantic Discriminator of the Topographical Regions in the Test Input Space. *arXiv preprint arXiv:2509.03242*. [[arXiv](https://arxiv.org/abs/2509.03242)]
+[1] De Vita, G., Humbatova, N., & Tonella, P. (2027). TopoMap: A Feature-Based Discriminator of the Topographical Regions in the Test Input Space. *Software Testing, Verification and Reliability* 37, no. 2, e70033. [[STVR](https://doi.org/10.1002/stvr.70033)]
